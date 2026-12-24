@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#11110f" />
+  <title>Where to Start in the Bible | The Ninety and Nine</title>
+  <meta name="description" content="A simple, pressure-free guide to opening the Bible for the first time (or coming back to it after a long break)." />
+  <style>
+    :root { --ink:#11110f; --cream:#f4f0e6; --orange:#ff5c35; --acid:#dfff50; --lavender:#c9b7ff; }
+    * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--cream); } a { color:inherit; }
+    .nav { height:74px; display:flex; align-items:center; justify-content:space-between; padding:0 4vw; border-bottom:2px solid var(--ink); background:var(--cream); position:sticky; top:0; z-index:20; }
+    .nav-brand { display:flex; align-items:center; gap:12px; font-weight:900; text-transform:uppercase; text-decoration:none; }
+    .mini-mark { width:44px; height:44px; display:grid; place-items:center; border:2px solid var(--ink); border-radius:50%; background:var(--orange); font-size:15px; transform:rotate(-8deg); }
+    .nav-links { display:flex; gap:24px; align-items:center; }
+    .nav-links a { text-decoration:none; font-size:14px; font-weight:800; text-transform:uppercase; }
+    .nav-links a:last-child { border:2px solid var(--ink); padding:11px 17px; box-shadow:4px 4px 0 var(--ink); }
+    .eyebrow { font-weight:900; text-transform:uppercase; letter-spacing:.14em; font-size:12px; }
+    .hero { padding:70px 6vw 54px; border-bottom:2px solid var(--ink); background:var(--cream); }
+    .hero-inner { max-width:920px; margin:0 auto; }
+    h1 { margin:14px 0 18px; font-size:clamp(44px,7vw,88px); line-height:.88; letter-spacing:-.06em; text-transform:uppercase; }
+    h1 em { color:var(--orange); font-style:normal; }
+    .lead { max-width:680px; font-size:19px; line-height:1.55; margin:0; }
+    .wrap { max-width:920px; margin:0 auto; padding:56px 6vw 80px; }
+    .tip-box { background:var(--acid); border:2px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px 28px; margin:0 0 44px; }
+    .tip-box p { margin:8px 0 0; font-size:17px; line-height:1.55; }
+    h2 { margin:40px 0 16px; font-size:clamp(28px,4vw,44px); line-height:.95; letter-spacing:-.04em; text-transform:uppercase; }
+    .book-grid { display:grid; grid-template-columns:repeat(2,1fr); border:2px solid var(--ink); margin:18px 0 44px; }
+    .book-card { padding:26px; border-right:2px solid var(--ink); border-bottom:2px solid var(--ink); background:#fffdf8; }
+    .book-card:nth-child(2n) { border-right:0; }
+    .book-card:nth-last-child(-n+2) { border-bottom:0; }
+    .book-card:nth-child(1) { background:var(--orange); }
+    .book-card:nth-child(2) { background:var(--lavender); }
+    .book-card:nth-child(3) { background:var(--acid); }
+    .book-card:nth-child(4) { background:#fffdf8; }
+    .book-num { font-size:12px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; margin-bottom:8px; }
+    .book-card h3 { margin:0 0 10px; font-size:26px; line-height:1.05; letter-spacing:-.03em; text-transform:uppercase; }
+    .book-card p { margin:0 0 10px; font-size:15.5px; line-height:1.55; }
+    .book-card p:last-child { margin-bottom:0; font-weight:700; font-size:14px; }
+    .steps { display:grid; gap:14px; margin:18px 0 42px; }
+    .step { padding:20px 24px; border:2px solid var(--ink); background:#fffdf8; }
+    .step h3 { margin:0 0 6px; font-size:19px; text-transform:uppercase; }
+    .step p { margin:0; font-size:16px; line-height:1.55; }
+    .actions { display:flex; gap:14px; flex-wrap:wrap; margin-top:24px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 22px; border:2px solid var(--ink); text-decoration:none; font-weight:900; text-transform:uppercase; font-size:13px; box-shadow:5px 5px 0 var(--ink); transition:.18s ease; background:var(--cream); }
+    .button:hover { transform:translate(3px,3px); box-shadow:2px 2px 0 var(--ink); }
+    .button.primary { background:var(--ink); color:#fff; }
+    .footer { display:flex; justify-content:space-between; align-items:center; padding:32px 4vw; background:var(--ink); color:white; font-size:13px; }
+    .footer a { text-decoration:none; margin-left:20px; }
+    @media(max-width:760px){
+      .nav-links a:not(:last-child){display:none}
+      .book-grid{grid-template-columns:1fr}
+      .book-card{border-right:0!important;border-bottom:2px solid var(--ink)!important}
+      .book-card:last-child{border-bottom:0!important}
+      .footer{flex-direction:column;align-items:flex-start;gap:14px}
+      .footer a{margin:0 16px 0 0}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="nav-brand" href="./"><span class="mini-mark">99</span><span>The Ninety and Nine</span></a>
+    <div class="nav-links">
+      <a href="./meaning.html">What 99 means</a>
+      <a href="./study.html">Bible study</a>
+      <a href="./#join">Come find us</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">No jargon · No pressure</div>
+      <h1>Where to <em>Start</em> in the Bible.</h1>
+      <p class="lead">You don&rsquo;t have to start on page one and push through 1,200 pages. Here are four great places to open it up today, plus a simple 10-minute way to read.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="tip-box">
+      <div class="eyebrow">First tip</div>
+      <p>Pick a modern, plain-English translation like the <strong>NLT</strong> (New Living Translation), <strong>NIV</strong>, or <strong>ESV</strong>. You can read any of them free on the YouVersion Bible app or BibleGateway.com.</p>
+    </div>
+
+    <h2>Four Great Places to Begin</h2>
+    <div class="book-grid">
+      <div class="book-card">
+        <div class="book-num">01 · Our ministry&rsquo;s home chapter</div>
+        <h3>The Gospel of Luke</h3>
+        <p>Written like an honest investigation of Jesus&rsquo; life—full of compassion for outsiders, doubters, and the people everyone else overlooked.</p>
+        <p>Start with: Luke 15 (the lost sheep, lost coin, and prodigal son).</p>
+      </div>
+      <div class="book-card">
+        <div class="book-num">02 · For hard or heavy days</div>
+        <h3>The Psalms</h3>
+        <p>Raw, unfiltered prayers and songs—grief, anger, anxiety, relief, and hope all spoken straight to God without pretending everything is fine.</p>
+        <p>Start with: Psalm 23, Psalm 34, or Psalm 139.</p>
+      </div>
+      <div class="book-card">
+        <div class="book-num">03 · Who Jesus actually is</div>
+        <h3>The Gospel of John</h3>
+        <p>Personal, poetic, and direct. Focuses on real one-on-one conversations Jesus had with people who felt unseen, exhausted, or stuck.</p>
+        <p>Start with: John 1, John 4, or John 10.</p>
+      </div>
+      <div class="book-card">
+        <div class="book-num">04 · Practical everyday faith</div>
+        <h3>The Book of James</h3>
+        <p>Short (just 5 chapters) and down to earth. Talks about patience, how we treat people, getting through tough seasons, and faith that actually shows up in real life.</p>
+        <p>Start with: James 1 (takes about 4 minutes).</p>
+      </div>
+    </div>
+
+    <h2>A Simple 10-Minute Rhythm</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Read just one short section</h3>
+        <p>Five to fifteen verses is plenty. Don&rsquo;t rush to finish a chapter just to check a box.</p>
+      </div>
+      <div class="step">
+        <h3>2. Notice one thing that stands out</h3>
+        <p>A single line that comforts you, confuses you, or makes you pause is enough for today.</p>
+      </div>
+      <div class="step">
+        <h3>3. Ask one honest question</h3>
+        <p>Bring it straight to God—or bring it to our Sunday Discord gathering. Questions are always welcome here.</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="button primary" href="./study.html">Start the 6-Week Lost &amp; Found Study →</a>
+      <a class="button" href="./meaning.html">What 99 Means</a>
+      <a class="button" href="./">← Back to Home</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 The Ninety and Nine</div>
+    <div>
+      <a href="./">Home</a>
+      <a href="./meaning.html">What 99 Means</a>
+      <a href="./study.html">Bible Study</a>
+      <a href="./support.html">Prayer &amp; Support</a>
+    </div>
+  </footer>
+</body>
+</html>
