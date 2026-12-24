@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#11110f" />
+  <title>What The Ninety and Nine Means | The Ninety and Nine</title>
+  <meta name="description" content="The Scripture behind the name The Ninety and Nine (Luke 15:4-6) and why this ministry exists for the one." />
+  <style>
+    :root { --ink:#11110f; --cream:#f4f0e6; --orange:#ff5c35; --acid:#dfff50; --lavender:#c9b7ff; }
+    * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--cream); } a { color:inherit; }
+    .nav { height:74px; display:flex; align-items:center; justify-content:space-between; padding:0 4vw; border-bottom:2px solid var(--ink); background:var(--cream); position:sticky; top:0; z-index:20; }
+    .nav-brand { display:flex; align-items:center; gap:12px; font-weight:900; text-transform:uppercase; text-decoration:none; }
+    .mini-mark { width:44px; height:44px; display:grid; place-items:center; border:2px solid var(--ink); border-radius:50%; background:var(--orange); font-size:15px; transform:rotate(-8deg); }
+    .nav-links { display:flex; gap:24px; align-items:center; }
+    .nav-links a { text-decoration:none; font-size:14px; font-weight:800; text-transform:uppercase; }
+    .nav-links a:last-child { border:2px solid var(--ink); padding:11px 17px; box-shadow:4px 4px 0 var(--ink); }
+    .eyebrow { font-weight:900; text-transform:uppercase; letter-spacing:.14em; font-size:12px; }
+    .hero { padding:72px 6vw 58px; border-bottom:2px solid var(--ink); background:var(--cream); }
+    .hero-inner { max-width:920px; margin:0 auto; }
+    h1 { margin:14px 0 20px; font-size:clamp(46px,7vw,92px); line-height:.88; letter-spacing:-.06em; text-transform:uppercase; }
+    h1 em { color:var(--orange); font-style:normal; }
+    .lead { max-width:680px; font-size:20px; line-height:1.55; margin:0; }
+    .wrap { max-width:920px; margin:0 auto; padding:60px 6vw 80px; }
+    .quote-box { background:var(--acid); border:2px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:28px 30px; margin:0 0 46px; }
+    .quote-box blockquote { margin:0 0 12px; font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:22px; line-height:1.5; }
+    .quote-box cite { font-style:normal; font-size:12px; font-weight:900; text-transform:uppercase; letter-spacing:.12em; }
+    h2 { margin:44px 0 16px; font-size:clamp(30px,4.5vw,48px); line-height:.95; letter-spacing:-.04em; text-transform:uppercase; }
+    .prose p { font-size:18px; line-height:1.65; margin:0 0 18px; }
+    .heart-box { background:var(--ink); color:var(--cream); border:2px solid var(--ink); padding:28px 30px; margin:34px 0 42px; }
+    .heart-box .eyebrow { color:var(--acid); margin-bottom:10px; }
+    .heart-box p { margin:0; font-size:18px; line-height:1.6; }
+    .values-grid { display:grid; grid-template-columns:repeat(2,1fr); border:2px solid var(--ink); margin:20px 0 48px; }
+    .value-card { padding:26px; border-right:2px solid var(--ink); border-bottom:2px solid var(--ink); background:#fffdf8; }
+    .value-card:nth-child(2n) { border-right:0; }
+    .value-card:nth-last-child(-n+2) { border-bottom:0; }
+    .value-card:nth-child(1) { background:var(--orange); }
+    .value-card:nth-child(2) { background:var(--lavender); }
+    .value-card:nth-child(3) { background:var(--acid); }
+    .value-card:nth-child(4) { background:#fffdf8; }
+    .value-num { font-size:12px; font-weight:900; letter-spacing:.12em; margin-bottom:8px; }
+    .value-card h3 { margin:0 0 10px; font-size:24px; line-height:1.05; letter-spacing:-.03em; text-transform:uppercase; }
+    .value-card p { margin:0; font-size:15.5px; line-height:1.55; }
+    .practice-grid { display:grid; gap:14px; margin:20px 0 44px; }
+    .practice-item { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 24px; border:2px solid var(--ink); background:#fffdf8; }
+    .practice-item h3 { margin:0 0 6px; font-size:20px; text-transform:uppercase; letter-spacing:-.02em; }
+    .practice-item p { margin:0; font-size:15.5px; line-height:1.5; }
+    .badge { flex-shrink:0; border:2px solid var(--ink); background:var(--orange); padding:7px 12px; font-size:12px; font-weight:900; text-transform:uppercase; letter-spacing:.08em; }
+    .actions { display:flex; gap:14px; flex-wrap:wrap; margin-top:28px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 22px; border:2px solid var(--ink); text-decoration:none; font-weight:900; text-transform:uppercase; font-size:13px; box-shadow:5px 5px 0 var(--ink); transition:.18s ease; background:var(--cream); }
+    .button:hover { transform:translate(3px,3px); box-shadow:2px 2px 0 var(--ink); }
+    .button.primary { background:var(--ink); color:#fff; }
+    .footer { display:flex; justify-content:space-between; align-items:center; padding:32px 4vw; background:var(--ink); color:white; font-size:13px; }
+    .footer a { text-decoration:none; margin-left:20px; }
+    @media(max-width:760px){
+      .nav-links a:not(:last-child){display:none}
+      .values-grid{grid-template-columns:1fr}
+      .value-card{border-right:0!important;border-bottom:2px solid var(--ink)!important}
+      .value-card:last-child{border-bottom:0!important}
+      .practice-item{flex-direction:column;align-items:flex-start}
+      .footer{flex-direction:column;align-items:flex-start;gap:14px}
+      .footer a{margin:0 16px 0 0}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="nav-brand" href="./"><span class="mini-mark">99</span><span>The Ninety and Nine</span></a>
+    <div class="nav-links">
+      <a href="./">Home</a>
+      <a href="./study.html">Bible study</a>
+      <a href="./#join">Come find us</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">New to faith? Start here</div>
+      <h1>What <em>The Ninety &amp; Nine</em> Means.</h1>
+      <p class="lead">The Scripture behind the name, why we leave the ninety-nine to go after the one, and what it means for anyone finding their way back home.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="quote-box">
+      <blockquote>&ldquo;Suppose one of you has a hundred sheep and loses one of them. Doesn&rsquo;t he leave the ninety-nine in the open country and go after the lost sheep until he finds it? And when he finds it, he joyfully puts it on his shoulders and goes home.&rdquo;</blockquote>
+      <cite>Luke 15:4&ndash;6 &middot; The Parable of the Lost Sheep</cite>
+    </div>
+
+    <section class="prose">
+      <h2>The Story Behind the Name</h2>
+      <p>In Luke 15, Jesus tells a story about a shepherd with a hundred sheep who notices that just one is missing. By ordinary math, keeping ninety-nine out of a hundred would look like a success. Instead, the shepherd leaves the ninety-nine who are already safe in the fold and goes out searching for the single one that wandered off, got hurt, or lost its way.</p>
+      <p>Just as important is what happens when he finds it: he does not scold it or make it prove itself on the walk back. He lifts it onto his own shoulders and carries it home rejoicing.</p>
+    </section>
+
+    <div class="heart-box">
+      <div class="eyebrow">The heart of the ministry</div>
+      <p>Plenty of spaces are built for people who already feel put together. The Ninety and Nine exists for the one&mdash;anyone carrying heavy questions, past hurt, doubt, or distance who wonders if God still cares enough to come looking for them.</p>
+    </div>
+
+    <section>
+      <h2>What We Stand For</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-num">01</div>
+          <h3>Questions Welcome</h3>
+          <p>You never have to pretend you have it all figured out. Honest doubt and real hope belong in the same room.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-num">02</div>
+          <h3>You Are Not Alone</h3>
+          <p>A place for the lost, the found, and everyone in between&mdash;especially anyone who has felt overlooked or too far gone.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-num">03</div>
+          <h3>Start Where You Are</h3>
+          <p>Faith isn&rsquo;t a polished performance. It&rsquo;s a real walk with real people, right from the middle of wherever life has you today.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-num">04</div>
+          <h3>Come As You Are</h3>
+          <p>No perfection required to belong. Leave the haze behind and find your way back home.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How It Shows Up Today</h2>
+      <div class="practice-grid">
+        <div class="practice-item">
+          <div>
+            <h3>Sunday Community Gathering</h3>
+            <p>Open weekly gathering on Discord for honest conversation, prayer, and encouragement.</p>
+          </div>
+          <span class="badge">Sundays · 8 PM ET</span>
+        </div>
+        <div class="practice-item">
+          <div>
+            <h3>Lost &amp; Found Bible Study</h3>
+            <p>A six-week guided workbook written for real life and hard days, getting grounded in Scripture one step at a time.</p>
+          </div>
+          <span class="badge">6-Week Study</span>
+        </div>
+        <div class="practice-item">
+          <div>
+            <h3>Resources &amp; Outreach</h3>
+            <p>Welcoming spaces for anyone new to faith, looking for community, or digging deeper into Scripture and stories.</p>
+          </div>
+          <span class="badge">Open to All</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="button primary" href="./study.html">Read the Bible Study →</a>
+        <a class="button" href="https://discord.gg/sMMqYFrbh" target="_blank" rel="noopener">Join Us on Discord ↗</a>
+        <a class="button" href="./">← Back to Home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 The Ninety and Nine</div>
+    <div>
+      <a href="./">Home</a>
+      <a href="./study.html">Bible Study</a>
+      <a href="https://discord.gg/sMMqYFrbh" target="_blank" rel="noopener">Discord</a>
+      <a href="https://www.instagram.com/theninetyandnine_m/" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:ninetyandnine_m@outlook.com">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
